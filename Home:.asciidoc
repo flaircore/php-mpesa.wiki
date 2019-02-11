@@ -6,13 +6,9 @@ Code examples when making STKPush requests
   //START OF php FILE 1
 
   use Flaircore\Mpesa\Logger\MpesaLogger;
-
   use Flaircore\Mpesa\MpesaConfigs;
-
   use Flaircore\Mpesa\MpesaItem;
-
   use Flaircore\Mpesa\Requests\stkPush;
-
 
   //Load up you objects with the relevant details 
    $mpesaConfigs = new MpesaConfigs();
@@ -46,7 +42,6 @@ Code examples when making STKPush requests
    * check in your root directory /mpesa_request_logs/{log files in here}
    * NOTE $mpesaRequest->mpesaSTKPush() returns Json data
    */
-
   $logger = new MpesaLogger();
   $logger->logResponse('name_of_your_log_file.log', $mpesaRequest->mpesaSTKPush());
 
