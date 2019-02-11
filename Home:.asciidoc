@@ -3,6 +3,7 @@ Welcome to the php-mpesa wiki!
 Code examples when making STKPush requests
 
 `<?php`
+  //START OF php FILE 1
 
   use Flaircore\Mpesa\Logger\MpesaLogger;
 
@@ -49,9 +50,12 @@ Code examples when making STKPush requests
   $logger = new MpesaLogger();
   $logger->logResponse('name_of_your_log_file.log', $mpesaRequest->mpesaSTKPush());
 
+  // End of php FILE 1
+
 In your callback url use stkPushResponse class `\Flaircore\Mpesa\Responses\stkPushResponse'
 
 `<?php`
+  // START of php FILE 2
 
   /**
    * This file servers 'https://mysite/my-secret-secure-url/'
@@ -68,3 +72,5 @@ In your callback url use stkPushResponse class `\Flaircore\Mpesa\Responses\stkPu
    */
   $logger = new MpesaLogger();
   $logger->logResponse('stkResponseCallBack.log', $stkCallbackResponse);
+
+  // End of php file 2
