@@ -19,7 +19,7 @@ Code examples when making STKPush requests
    $mpesaConfigs->setConsumerKey('your consumer key');
    $mpesaConfigs->setConsumerSecret('your consumer secret);
    $mpesaConfigs->setPassKey('your passkey');
-   $mpesaConfigs->setEnviroment('sandbox');#TODO work on request urls
+   $mpesaConfigs->setEnviroment('sandbox');#sandbox or live
 
    $mpesaItem = new MpesaItem($mpesaConfigs);
    $mpesaItem->setBusinessShortCode('your business shortcode');
