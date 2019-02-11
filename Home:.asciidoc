@@ -58,7 +58,7 @@ In your callback url use stkPushResponse class `\Flaircore\Mpesa\Responses\stkPu
   // START of php FILE 2
 
   /**
-   * This file servers 'https://mysite/my-secret-secure-url/'
+   * This file serves 'https://mysite/my-secret-secure-url/'
    * from the above request
    */
 
