@@ -63,6 +63,7 @@ In your callback url use stkPushResponse class `\Flaircore\Mpesa\Responses\stkPu
    */
 
   use Flaircore\Mpesa\Responses\stkPushResponse;
+  use Flaircore\Mpesa\Logger\MpesaLogger;
 
   $mpesaResponse = new stkPushResponse();
   $stkCallbackResponse = $mpesaResponse->stkPushResponseData(); //Json data
